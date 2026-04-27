@@ -1,0 +1,248 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    background-color: #fff5ee;
+    margin-bottom: 50px;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+header h1 {
+    padding-top: 50px;
+    margin-bottom: 50px;
+    font-size: 50px;
+}
+
+header img {
+    width: 250px;
+    padding-top: 25px;
+    margin-bottom: 50px;
+}
+
+.pokemon-grid {
+    max-width: 2000px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 auto;
+    gap: 50px 50px;
+}
+
+.pokemon-cards {
+    background: #0D0D0D;
+    width: 300px;
+    padding: 2.5px;
+    border-radius: 24px;
+    position: relative;
+    overflow: hidden;
+    border: 5px solid transparent;
+    animation: gradientBorder 1s linear infinite;
+}
+
+.pokemon-content-wrapper {
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.pokemon-cards:hover {
+    animation: gradientBorder 1.5s linear infinite;
+    background: linear-gradient(to right, #120020, #120020) content-box,
+		conic-gradient(
+				from var(--angle),
+				#120020 0deg,
+				#f36fff 53.3deg,
+				#268aff 90.46deg,
+				#52eaea 126.24deg,
+				#120020 178.82deg,
+				#120020 360deg
+			)
+			border-box;
+}
+
+@keyframes gradientBorder {
+	from {
+		--angle: 0turn;
+	}
+	to {
+		--angle: 1turn;
+	}
+}
+
+@property --angle {
+	syntax: "<angle>";
+	inherits: true;
+	initial-value: 0turn;
+}
+
+.pokemon-cards img {
+    margin-bottom: 30px;
+    max-width: 200px;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    transition: all 0.3s ease;
+}
+
+.pokemon-cards a,
+h5 {
+    margin: 10px 0px;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.pokemon-type {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;  
+}
+.pokemon-type span{
+    border-radius: 10px;
+    padding: 7.5px;
+    color: white;
+}
+
+.type {
+    padding: 7px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: white;
+}
+
+.pokemon-cards a:hover {
+    text-decoration: underline;
+    color: #4e91fd;
+    cursor: pointer;
+}
+
+.pokemon-cards:hover {
+    box-shadow: 5px 5px 15px 5px #120020, -9px 5px 15px 5px #f36fff, -7px -5px 15px 5px #268aff, 12px -5px 15px 5px #52eaea, 12px 10px 15px 7px #120020, -10px 10px 15px 7px #FF616B, -10px -7px 27px 1px #8E5CFF, -50px -50px 0px -30px rgba(255,0,0,0);
+    cursor: pointer;
+}
+
+.pokemon-cards:hover:has(.ghost) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #66b)
+}
+.pokemon-cards:hover:has(.flying) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #89f)
+}
+.pokemon-cards:hover:has(.fighting) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #b54)
+}
+.pokemon-cards:hover:has(.water) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #39f)
+}
+.pokemon-cards:hover:has(.fire) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #f42)
+}
+.pokemon-cards:hover:has(.steel) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #aab)
+}
+.pokemon-cards:hover:has(.psychic) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #f59)
+}
+.pokemon-cards:hover:has(.fairy) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #e9e)
+}
+.pokemon-cards:hover:has(.ground) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #db5)
+}
+.pokemon-cards:hover:has(.dragon) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #76e)
+}
+.pokemon-cards:hover:has(.ice) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #6cf)
+}
+.pokemon-cards:hover:has(.rock) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #ba6)
+}
+.pokemon-cards:hover:has(.electric) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #fc3)
+}
+.pokemon-cards:hover:has(.normal) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #A8A77A)
+}
+.pokemon-cards:hover:has(.normal) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #A8A77A)
+}
+.pokemon-cards:hover:has(.grass) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #7AC74C)
+}
+.pokemon-cards:hover:has(.poison) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #A33EA1)
+}
+.pokemon-cards:hover:has(.bug) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #A6B91A)
+}
+.pokemon-cards:hover:has(.dark) img {
+    transform: scale(1.13);
+    cursor: pointer;
+    filter: drop-shadow(10px 10px 15px #705746)
+}
+.normal   { background-color: #A8A77A; }
+.fire     { background-color: #EE8130; }
+.water    { background-color: #6390F0; }
+.electric { background-color: #F7D02C; }
+.grass    { background-color: #7AC74C; }
+.ice      { background-color: #96D9D6; }
+.fighting { background-color: #C22E28; }
+.poison   { background-color: #A33EA1; }
+.ground   { background-color: #E2BF65; }
+.flying   { background-color: #A98FF3; }
+.psychic  { background-color: #F95587; }
+.bug      { background-color: #A6B91A; }
+.rock     { background-color: #B6A136; }
+.ghost    { background-color: #735797; }
+.dragon   { background-color: #6F35FC; }
+.dark     { background-color: #705746; }
+.steel    { background-color: #B7B7CE; }
+.fairy    { background-color: #D685AD; }
